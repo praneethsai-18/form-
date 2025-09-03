@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header h1 {
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            box-sizing: border-box;
+        }
+
+        .submit-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .submit-button:hover {
+            background-color: #45a049;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            input,
+            select,
+            textarea {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="title">College Survey</h1>
+    </header>
+
+    <p id="description">Fill details below to complete College Survey</p>
+
+    <form id="survey-form">
+        <!-- Name -->
+        <label for="name">Name</label>
+        <input id="name" type="text" name="name" placeholder="Enter Your Name" required>
+        <br>
+
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="Example@mail.com" required>
+        <br>
+
+        <!-- Age -->
+        <label for="age">Age</label>
+        <input id="age" type="number" name="age" min="18" max="100" placeholder="18" required>
+        <br>
+
+        <!-- College Name -->
+        <label for="college">College Name</label>
+        <input id="college" type="text" name="college" placeholder="Enter College Name" required>
+        <br>
+
+        <!-- Dropdowns -->
+        <label for="recommend">Will you recommend this college to others?</label>
+        <select id="recommend" name="recommend">
+            <option value="5">5 (very likely)</option>
+            <option value="4">4</option>
+            <option value="3">3</option>
+            <option value="2">2</option>
+            <option value="1">1</option>
+            <option value="0">0 (very unlikely)</option>
+        </select>
+        <br>
+
+        <label for="teaching">Are you satisfied with the teaching staff and their methods?</label>
+        <select id="teaching" name="teaching">
+            <option value="extremely_satisfied">Extremely satisfied</option>
+            <option value="very_satisfied">Very satisfied</option>
+            <option value="satisfied">Satisfied</option>
+            <option value="neutral">Neutral</option>
+            <option value="dissatisfied">Dissatisfied</option>
+            <option value="extremely_dissatisfied">Extremely dissatisfied</option>
+        </select>
+        <br>
+
+        <label for="library">Was it easy to obtain necessary resources from the college library?</label>
+        <select id="library" name="library">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select>
+        <br>
+
+        <label for="course_registration">Do you feel it is easier to register for different courses?</label>
+        <select id="course_registration" name="course_registration">
+            <option value="extremely_satisfied">Extremely satisfied</option>
+            <option value="very_satisfied">Very satisfied</option>
+            <option value="satisfied">Satisfied</option>
+            <option value="neutral">Neutral</option>
+            <option value="dissatisfied">Dissatisfied</option>
+            <option value="extremely_dissatisfied">Extremely dissatisfied</option>
+        </select>
+        <br>
+
+        <label for="faculty_support">How supportive were the faculty members?</label>
+        <select id="faculty_support" name="faculty_support">
+            <option value="extremely_supportive">Extremely supportive</option>
+            <option value="very_supportive">Very supportive</option>
+            <option value="supportive">Supportive</option>
+            <option value="neutral">Neutral</option>
+            <option value="unsupportive">Unsupportive</option>
+            <option value="very_unsupportive">Very Unsupportive</option>
+        </select>
+        <br>
+
+        <label for="hostel">What do you think of the hostel?</label>
+        <select id="hostel" name="hostel">
+            <option value="extremely_crowded">Extremely crowded</option>
+            <option value="very_crowded">Very crowded</option>
+            <option value="somewhat_crowded">Somewhat crowded</option>
+            <option value="not_so_crowded">Not so crowded</option>
+            <option value="not_at_all_crowded">Not at all crowded</option>
+        </select>
+        <br>
+
+        <label for="another_course">Given a chance, are you willing to pursue another course at the college?</label>
+        <select id="another_course" name="another_course">
+            <option value="definitely_yes">Definitely, Yes</option>
+            <option value="probably_yes">Probably, Yes</option>
+            <option value="probably_no">Probably, No</option>
+            <option value="definitely_no">Definitely, No</option>
+            <option value="cant_say">Can't say</option>
+        </select>
+        <br>
+
+        <label for="friends_benefit">Do you think your siblings or friends will benefit?</label>
+        <select id="friends_benefit" name="friends_benefit">
+            <option value="definitely_yes">Definitely, Yes</option>
+            <option value="probably_yes">Probably, Yes</option>
+            <option value="probably_no">Probably, No</option>
+            <option value="definitely_no">Definitely, No</option>
+            <option value="cant_say">Can't say</option>
+        </select>
+        <br>
+
+        <!-- Radio buttons -->
+        <label><b>How about your overall experience?</b></label><br>
+        <input type="radio" id="never" name="overall_experience" value="never">
+        <label for="never">I don’t have a job</label><br>
+
+        <input type="radio" id="manage_well" name="overall_experience" value="manage_well">
+        <label for="manage_well">No, I manage them both well</label><br>
+
+        <input type="radio" id="rarely" name="overall_experience" value="rarely">
+        <label for="rarely">Yes, but rarely</label><br>
+
+        <input type="radio" id="often" name="overall_experience" value="often">
+        <label for="often">Yes, often</label><br>
+
+        <input type="radio" id="always" name="overall_experience" value="always">
+        <label for="always">Yes, always</label><br><br>
+
+        <!-- Checkboxes -->
+        <label><b>What do you think about extracurricular activities?</b></label><br>
+        <input type="checkbox" id="few" name="extracurricular" value="too_few">
+        <label for="few">They are too few</label><br>
+
+        <input type="checkbox" id="just_right" name="extracurricular" value="just_right">
+        <label for="just_right">They are just right</label><br>
+
+        <input type="checkbox" id="overwhelmed" name="extracurricular" value="overwhelmed">
+        <label for="overwhelmed">I was overwhelmed with the number</label><br><br>
+
+        <!-- Textarea -->
+        <label for="feedback">Please provide additional feedback</label><br>
+        <textarea id="feedback" name="feedback" rows="5" cols="60" placeholder="Write something..."></textarea><br><br>
+
+        <!-- Submit -->
+        <input type="submit" value="Submit Form" class="submit-button">
+    </form>
+
+    <script>
+        document.getElementById("survey-form").addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            const checkboxes = Array.from(document.querySelectorAll('input[name="extracurricular"]:checked')).map(el => el.value);
+
+            const formData = {
+                name: document.getElementById("name").value,
+                email: document.getElementById("email").value,
+                age: document.getElementById("age").value,
+                college: document.getElementById("college").value,
+                recommend: document.getElementById("recommend").value,
+                teaching: document.getElementById("teaching").value,
+                library: document.getElementById("library").value,
+                course_registration: document.getElementById("course_registration").value,
+                faculty_support: document.getElementById("faculty_support").value,
+                hostel: document.getElementById("hostel").value,
+                another_course: document.getElementById("another_course").value,
+                friends_benefit: document.getElementById("friends_benefit").value,
+                overall_experience: document.querySelector('input[name="overall_experience"]:checked')?.value || "",
+                extracurricular: checkboxes,
+                feedback: document.getElementById("feedback").value
+            };
+
+            const res = await fetch("http://localhost:5000/submit", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(formData)
+            });
+
+            const data = await res.json();
+            alert(data.message);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
